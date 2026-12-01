@@ -19,9 +19,6 @@ Run without `--include-g1` for a pre-term warning (no grades) or with `--include
 ## How to Run Locally
 
 ```bash
-git clone <your-repo-url>
-cd student-risk-bayes
-
 python -m venv .venv
 source .venv/bin/activate   # On Windows: .venv\Scripts\activate
 
